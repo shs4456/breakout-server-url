@@ -652,7 +652,7 @@
     "username": "성현석",
     "role": "admin",
     "issued_at": "2026-11-19T09:32:53.296155",
-    "expires_at": "2027-12-11T01:14:12.897734",
+    "expires_at": "2027-12-11T08:43:36.690688",
     "ip": "127.0.0.1",
     "client_type": "admin_panel",
     "client_version": "",
@@ -691,5 +691,16 @@
     "client_version": "1.0.681",
     "app_name": "tama_client",
     "client_flavor": "consumer"
+  },
+  "IEkSxPwt_OuIdCs9R7htMwAAmlc0dgFcshbJ65bNL8M": {
+    "username": "성현석",
+    "role": "admin",
+    "issued_at": "2026-12-11T08:43:38.278484",
+    "expires_at": "2027-12-11T08:43:38.278484",
+    "ip": "127.0.0.1",
+    "client_type": "tama_client",
+    "client_version": "1.0.687",
+    "app_name": "tama_client",
+    "client_flavor": "main"
   }
 }
