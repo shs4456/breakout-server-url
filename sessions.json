@@ -608,10 +608,10 @@
     "username": "성현석",
     "role": "admin",
     "issued_at": "2026-10-14T20:23:20.993695",
-    "expires_at": "2027-11-30T13:01:30.889468",
+    "expires_at": "2027-12-10T19:23:51.425245",
     "ip": "127.0.0.1",
     "client_type": "tama_client",
-    "client_version": "1.0.683",
+    "client_version": "1.0.709",
     "app_name": "tama_client",
     "client_flavor": "main"
   },
@@ -625,17 +625,6 @@
     "client_version": "",
     "app_name": "",
     "client_flavor": ""
-  },
-  "JMN13_ETyt4-3PCYmkqIXALoG7JakpnLFTGznibpcUk": {
-    "username": "김성원",
-    "role": "user",
-    "issued_at": "2026-10-27T08:59:01.722445",
-    "expires_at": "2027-10-27T08:59:01.722445",
-    "ip": "127.0.0.1",
-    "client_type": "tama_client",
-    "client_version": "1.0.533",
-    "app_name": "tama_client",
-    "client_flavor": "consumer"
   },
   "TUc8_vtzzJMHC3fbtnhgVN1trrwbmIREEdHMYBWkYK4": {
     "username": "고경진",
@@ -663,7 +652,7 @@
     "username": "성현석",
     "role": "admin",
     "issued_at": "2026-11-19T09:32:53.296155",
-    "expires_at": "2027-11-30T13:02:19.154226",
+    "expires_at": "2027-12-11T01:03:12.756932",
     "ip": "127.0.0.1",
     "client_type": "admin_panel",
     "client_version": "",
@@ -674,10 +663,10 @@
     "username": "성현석",
     "role": "admin",
     "issued_at": "2026-11-27T07:02:32.853012",
-    "expires_at": "2027-11-30T13:02:19.399500",
+    "expires_at": "2027-12-11T01:03:10.908715",
     "ip": "127.0.0.1",
     "client_type": "tama_client",
-    "client_version": "1.0.683",
+    "client_version": "1.0.687",
     "app_name": "tama_client",
     "client_flavor": "main"
   },
@@ -691,5 +680,16 @@
     "client_version": "1.0.684",
     "app_name": "tama_client",
     "client_flavor": "main"
+  },
+  "xlo8jyBzo0AelMWUdSYFyqdBCUn1ZSk79xllnYpfagU": {
+    "username": "김성원",
+    "role": "user",
+    "issued_at": "2026-12-11T01:03:14.630951",
+    "expires_at": "2027-12-11T01:03:14.631452",
+    "ip": "127.0.0.1",
+    "client_type": "tama_client",
+    "client_version": "1.0.681",
+    "app_name": "tama_client",
+    "client_flavor": "consumer"
   }
 }
